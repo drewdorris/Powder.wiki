@@ -1,5 +1,7 @@
 ## Powder Wiki Resources
 
+[Powder configuration](https://github.com/Ruinscraft/Powder/wiki/Powder-configuration)
+
 [Particles & characters configuration](https://github.com/Ruinscraft/Powder/wiki/Particles-&-characters-configuration)
 
 ## External Resources
