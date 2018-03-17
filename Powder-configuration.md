@@ -1,10 +1,10 @@
-## Powder configuration (mostly copied from default config.yml)
-
-Permission node for each Powder: powder.powder.{name-of-powder}
+Permission node for each Powder: **powder.powder.{name-of-powder}**
 
 Example: **powder.powder.fire**
 
 Check the [default config.yml](https://github.com/Ruinscraft/Powder/blob/master/src/main/resources/config.yml) for examples of each setting
+
+## Individual Powder configuration (mostly copied from default config.yml)
 
 ### name:
   Display name of the Powder (no spaces) (required)
