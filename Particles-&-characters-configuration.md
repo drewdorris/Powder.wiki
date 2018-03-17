@@ -3,12 +3,12 @@ Characters are used in the "map", "dusts", and "changes" configuration sections 
 
 Changing a particle in the "changes" configuration section will change it for all of its uses in the Powder's configuration. 
 
-A particle change looks like: 'CHARACTER;PARTICLENAME;XOFFSET;YOFFSET;ZOFFSET;DATA'
+A particle change looks like: **'CHARACTER;PARTICLENAME;XOFFSET;YOFFSET;ZOFFSET;DATA'**
 
 XOFFSET, YOFFSET, ZOFFSET, and DATA will function differently depending on the particle. More information can be found here: https://minecraft.gamepedia.com/Commands/particle
 XOFFSET, YOFFSET, and ZOFFSET are all divided by 255, as offsets are mostly used for RGB decimal values. Take this into account when using these values for a particle that does not need to be divided by 255, like the NOTE particle.
 
-A real example: 'C;REDSTONE;244;244;0' -- in the case of the REDSTONE particle, this would create a yellow REDSTONE particle, assigned to C for all of its uses in the dusts and map configuration sections of the Powder. Data can be left empty. 
+A real example: **'C;REDSTONE;244;244;0'** -- in the case of the REDSTONE particle, this would create a yellow REDSTONE particle, assigned to C for all of its uses in the dusts and map configuration sections of the Powder. Data can be left empty. 
 
 ### Default map characters
 **1st: character, 2nd: the enum/name for the particle, 3rd: description**
