@@ -6,6 +6,8 @@ Check the [default config.yml](https://github.com/Ruinscraft/Powder/blob/master/
 
 _Vocabulary:_
 * _PowderMatrix: matrix of particles, such as a picture or whatever you draw in the 'matrices' section_
+* _Dust: particle which spawns in a random location within a given radius every given interval of time_
+* _SoundEffect: a sound effect spawned with a given volume & pitch every given interval of time_
 * _ParticleElement: Any element of a Powder, such as a Dust, SoundEffect, or ParticleMatrix_
 
 # Main configuration (config.yml)
