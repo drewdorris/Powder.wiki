@@ -95,7 +95,7 @@ _Vocabulary:_
 ## changes:
   The 'changes' section allows for a default Particle character to be edited for the rest of the Powder
 
-  More information on the 'Particles & Characters configuration' page
+  More information on the '[Particles & Characters configuration](https://github.com/Ruinscraft/Powder/wiki/Particles-&-characters-configuration)' page
 
     particleChar:
       The Particle which is being edited
