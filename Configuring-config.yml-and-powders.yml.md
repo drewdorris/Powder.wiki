@@ -134,6 +134,15 @@ _Vocabulary:_
       Slows down the song by a certain multiplier
       Most songs in NBS are made at 10 ticks/sec, so setting this to "2" might be the best
       default: 1
+    startTime:
+      The tick which this song will start at after the Powder is created
+      default: the defaultStartTime specified
+    repeatTime:
+      The time in ticks after the startTime in which the song will repeat
+      default: the defaultRepeatTime specified
+    iterations:
+      The amount of times that the song will play -- if set to 1, repeatTime doesn't matter
+      default: the defaultIterations specified
 
 ## sounds:
   Sounds are any sound in the game, played with a start time and at a certain interval for a certain amount of time
@@ -150,6 +159,15 @@ _Vocabulary:_
       The noteblock note of the sound you're playing
       Values from 0-24, decimals allowed
       default: 1
+    startTime:
+      The tick which this sound will play at after the Powder is created
+      default: the defaultStartTime specified
+    repeatTime:
+      The time in ticks after the startTime in which the sound will repeat
+      default: the defaultRepeatTime specified
+    iterations:
+      The amount of times that the sound will play -- if set to 1, repeatTime doesn't matter
+      default: the defaultIterations specified
 
 ## dusts:
   Dusts allow for random particles to be spawned with a start time and at a certain interval for a certain amount of time
@@ -172,8 +190,76 @@ _Vocabulary:_
       If true, this Dust will be spawn along with a specific note that's spawned in this Powder
       default: false
     attachedToNote:
-      The Sound enum which represents the sound being played to go along wit
+      The Sound enum which represents the sound being played to go along with
+      List of Sound enums: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html
       default: 'BLOCK_NOTE_HARP'
+    startTime:
+      The tick which this Dust will start at after the Powder is created
+      default: the defaultStartTime specified
+    repeatTime:
+      The time in ticks after the startTime in which the Dust will repeat
+      default: the defaultRepeatTime specified
+    iterations:
+      The amount of times that the Dust will play -- if set to 1, repeatTime doesn't matter
+      default: the defaultIterations specified
 
 ## matrices:
-  A matrix allows for a map of Particles to be shown around a player/location. (more soon)
+  A matrix allows for a map of Particles to be shown around a player/location. This is generally the most important part of a Powder, and may take some time to understand
+
+Each matrix can be defined with their own name with no limitations; it's just a placeholder (example: 'matrix1:')
+
+    spacing:
+      The amount of space between each particle, in blocks
+      default: the defaultSpacing parameter above
+    hasPitch:
+      If true, this matrix will follow the eyes of the player/entity attached to it (the pitch won't be stationary)
+      default: false
+    addedPitch:
+      Adds to the angle of pitch of the matrix (in degrees). 90 = a flat sheet over your head
+      default: 0
+    addedRotation:
+      Rotates the matrix in a certain direction (in degrees)
+      default: 0
+    addedTilt:
+      Tilts the matrix in a certain direction (in degrees)
+      This parameter is somewhat experimental, and does not work well for over 45 degrees
+      default: 0
+    startTime:
+      The tick which this matrix will play at after the Powder is created
+      default: the defaultStartTime specified
+    repeatTime:
+      The time in ticks after the startTime in which the matrix will repeat
+      default: the defaultRepeatTime specified
+    iterations:
+      The amount of times that the matrix will play -- if set to 1, repeatTime doesn't matter
+      default: the defaultIterations specified
+    layers:
+      Layers are the individual squares/sheets that make up the 3D matrix
+      Each layer can be defined with their own name with no limitations; it's just a placeholder (example: 'layer1:')
+        position:
+          The amount of spacing in front of or behind the main location
+          For example, if the spacing is .2 blocks and the position is specified as 8, the layer would be 1.6 blocks in front of the main location
+          Negative = backwards
+          default: 0
+        layerMatrix:
+          This is the map of the particles you put into the matrix; each particle is represented by a character
+          For example, a heart particle is the 'A' character
+          Default characters are listed here: https://github.com/Ruinscraft/Powder/wiki/Particles-&-characters-configuration
+          The player/entity/position is represented by the '?' character; the location is the eyes of a player/entity
+          Empty space is a '.'
+          For example:
+                - 'A.....A..AAAAA..A.....A'
+                - 'A.....A..A...A..A.....A'
+                - 'A..A..A..A...A..A..A..A'
+                - 'AAA.AAA..AAAAA..AAA.AAA'
+                - '.......................'
+                - '...........?...........'
+          This layerMatrix will say the word 'WOW' in heart particles above the player/entity/location (unless you choose to change what 'A' is in the 'changes' section)
+          These can be as large as you'd like, as long as the amount of particles don't lag you out.
+          Images can also be specified:
+                - 'img:flag-ca.png;39;39'
+                - '...................?'
+          Images are formatted 'img:(file);(width);(height)'
+          Images are sourced from the "images/" folder, or can be sourced from a URL ("imgur.com/blaglablalbabl.png")
+
+If you need any help/clarification on any of this, please feel free to message me here or on Spigot!
