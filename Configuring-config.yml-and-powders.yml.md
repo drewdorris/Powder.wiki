@@ -239,6 +239,7 @@ Each matrix can be defined with their own name with no limitations; it's just a 
         position:
           The amount of spacing in front of or behind the main location
           For example, if the spacing is .2 blocks and the position is specified as 8, the layer would be 1.6 blocks in front of the main location
+          Every matrix needs at least one layer with a position of 0, so that the matrix knows where the player is located when it's created
           Negative = backwards
           default: 0
         layerMatrix:
