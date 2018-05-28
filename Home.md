@@ -1,6 +1,6 @@
 ## Powder Wiki Resources
 
-[Commands & permissions](https://github.com/Ruinscraft/Powder/wiki/Configuring-config.yml-and-powders.yml)
+[Commands & permissions](https://github.com/Ruinscraft/Powder/wiki/Commands-and-permissions)
 
 [Configuring config.yml and powders.yml](https://github.com/Ruinscraft/Powder/wiki/Configuring-config.yml-and-powders.yml)
 
