@@ -33,6 +33,9 @@ Enables access to the ``/powder reload`` command, allowing a user to reload Powd
 ### powder.attach
 Enables access to attaching Powders to an entity or player you're looking at
 
+### powder.cancel
+Allows a user to cancel Powders which they did not create themselves
+
 ### powder.create
 Creates a stationary Powder at your location
 
