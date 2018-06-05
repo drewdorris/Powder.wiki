@@ -8,6 +8,8 @@
 
 ## External Resources
 
+[Additional Powder resources repository](https://github.com/Ruinscraft/powder-resources)
+
 [List of Sound enums/names](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html)
 
 [List of Particle enums/names](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Particle.html)
