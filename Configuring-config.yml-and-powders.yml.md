@@ -233,6 +233,55 @@ Each matrix can be defined with their own name with no limitations; it's just a 
     iterations:
       The amount of times that the matrix will play -- if set to 1, repeatTime doesn't matter
       default: the defaultIterations specified
+    settings:
+      Various alterations/settings for matrices
+      Some settings can not be set in the presence of other settings
+      rgb:
+        Edit the RGB values of the redstone particles in the matrix
+        r:
+          The increment in red
+        g:
+          The increment in green
+        b:
+          The increment in blue
+          default: 0 for all
+      flash:
+        Make the particles in the matrix flash in a different hue before the main matrix appears
+        flash:
+          The time in ticks in which the flash will appear before the main matrix
+          default: 0 (not enabled if 0)
+        r:
+          The increment in red
+        g:
+          The increment in green
+        b:
+          The increment in blue
+          default: 0 for all
+      gradient:
+        Gradients will create the matrix from one direction to another with a certain speed and time interval
+        type:
+          Number between 1 and 22, signifies which type of gradient
+          I can't list them all here but try out each 22 of them
+          default: 0 (not enabled if 0)
+        speed:
+          The time between the display of each piece of the gradient
+          Higher = slower
+          default: 1
+        length:
+          The length in particles that the gradient will travel
+          Higher = faster
+          default: 1
+      twist:
+        Twists the matrix in a certain direction
+        type:
+          Number between 1 and 3
+          Each of them twists the matrix on a certain axis
+        magnitude:
+          Amount of degrees the matrix will twist per each length of particles
+          default: 2
+        length:
+          The length in particles between each twist of the matrix
+          default: 1
     layers:
       Layers are the individual squares/sheets that make up the 3D matrix
       Each layer can be defined with their own name with no limitations; it's just a placeholder (example: 'layer1:')
