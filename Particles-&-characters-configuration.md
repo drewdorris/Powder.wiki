@@ -65,6 +65,4 @@ A real example: **'C;REDSTONE;244;244;0'** -- in the case of the REDSTONE partic
     y -- Nothing, can be assigned a particle
     z -- Nothing, can be assigned a particle
 
-[**Powder for showing each possible particle that can be used (a heart is beside each particle for comparison)**](https://hastebin.com/arateyazak.go)
-
 
