@@ -96,6 +96,7 @@ _Vocabulary:_
 
 ## changes:
   The 'changes' section allows for a default Particle character to be edited for the rest of the Powder
+  A Particle character is a certain particle referenced with a letter, like 'A' or 'B'. You can use this section to define characters as your own edited particles, such as for colored redstone particles or colored note particles. The characters are used in Dusts/ParticleMatrices/etc to define which particle to use
 
   More information on the '[Particles & Characters configuration](https://github.com/Ruinscraft/Powder/wiki/Particles-&-characters-configuration)' page
 
@@ -103,6 +104,10 @@ _Vocabulary:_
       The Particle which is being edited
       example: 'c' or 'G' or any A-Z & a-z character
       default: 'A'
+    note:
+      If you're using a 'NOTE' particle, you can just use this and ignore what's below (1.13+)
+      Set a value 1-24 to get all the different note particles that come out of a noteblock
+      example: 4
     particleEnum:
       The new Particle enum of the changed Particle character
       List of Particle enums: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Particle.html
@@ -116,7 +121,7 @@ _Vocabulary:_
       These parameters also allow various adjustments per Particle, such as RGB decimal values for 'REDSTONE' Particle
       defaults: 0
     data:
-      Extra data which the Particle may require
+      Extra data which the Particle may require, also used as an "extra" value for 'NOTE'
       default: 0
 
 ## songs:
@@ -131,8 +136,9 @@ _Vocabulary:_
       0-1 controls actual volume, 1+ increases the radius of how far you can hear it from
       default: 1
     multiplier:
-      Slows down the song by a certain multiplier
-      Most songs in NBS are made at 10 ticks/sec, so setting this to "2" might be the best
+      Slows down the song by a certain multiplier (higher = slower)
+      There are 20 ticks in a second, and most songs in NBS are made at 10 ticks/sec, so setting this to "2" would make the song 10 ticks/sec. (10 * 2 = 20)
+      I would like to replace this with a more intuitive 'tempo' value
       default: 1
     startTime:
       The tick which this song will start at after the Powder is created
